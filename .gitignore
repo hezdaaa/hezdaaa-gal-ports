@@ -1,0 +1,5 @@
+# 安装包统一走 GitHub Releases，不进 Git
+*.rpk
+.DS_Store
+Thumbs.db
+.vscode/
