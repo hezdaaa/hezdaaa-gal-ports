@@ -24,16 +24,23 @@
 
 ## 🎮 作品列表
 
-| 作品 | 原名 | 规模 | 源码仓库 | 状态 |
+| 作品 | 原名 | 规模 | 源码（新版 / 旧版） | 状态 |
 |---|---|---|---|---|
-| DRACU-RIOT! | ドラクリウト! | 52,787 页 / 106 块 | [dracu-riot-miband](https://github.com/hezdaaa/dracu-riot-miband) | 完成（5 线 + 后日谈） |
-| 千恋＊万花 | 千恋＊万花 | 55,861 页 / 112 块 | [qlwh-mibandported](https://github.com/hezdaaa/qlwh-mibandported) | 完成（6 线 + 后日谈） |
-| 天使☆騒々 RE-BOOT! | 天使☆騒々 RE-BOOT! | 62,683 页 / 126 块 | [tsxxreboot-miband](https://github.com/hezdaaa/tsxxreboot-miband) | 完成（6 线 + 后日谈） |
-| LimeLight Lemonade Jam | ライムライト・レモネードジャム | 69,818 页 / 140 块 | [limelight-lemonade-jam-miband](https://github.com/hezdaaa/limelight-lemonade-jam-miband) | 完成（6 线 + 后日谈） |
-| 纸上的魔法使 | 紙上の魔法使い | 12,500 页 / 25 块 | [zhishang-mofashi-miband](https://github.com/hezdaaa/zhishang-mofashi-miband) | 预览版（基础播放器） |
-| 缘之空 | ヨスガノソラ | 39,481 页 / 80 块 | [yosuga-no-sora-miband](https://github.com/hezdaaa/yosuga-no-sora-miband) | 基础版（基础播放器） |
+| DRACU-RIOT! | ドラクリウト! | 52,787 页 / 106 块 | [新版](https://github.com/hezdaaa/dracu-riot-miband/tree/new) · [旧版](https://github.com/hezdaaa/dracu-riot-miband/tree/main) | 完成（5 线 + 后日谈） |
+| 千恋＊万花 | 千恋＊万花 | 55,861 页 / 112 块 | [新版](https://github.com/hezdaaa/qlwh-mibandported/tree/new) · [旧版](https://github.com/hezdaaa/qlwh-mibandported/tree/main) | 完成（6 线 + 后日谈） |
+| 天使☆騒々 RE-BOOT! | 天使☆騒々 RE-BOOT! | 62,683 页 / 126 块 | [新版](https://github.com/hezdaaa/tsxxreboot-miband/tree/new) · [旧版](https://github.com/hezdaaa/tsxxreboot-miband/tree/main) | 完成（6 线 + 后日谈） |
+| LimeLight Lemonade Jam | ライムライト・レモネードジャム | 69,818 页 / 140 块 | [新版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/new) · [旧版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/main) | 完成（6 线 + 后日谈） |
+| 纸上的魔法使 | 紙上の魔法使い | 12,500 页 / 25 块 | [基础版](https://github.com/hezdaaa/zhishang-mofashi-miband/tree/main) | 基础播放器 |
+| 缘之空 | ヨスガノソラ | 39,481 页 / 80 块 | [基础版](https://github.com/hezdaaa/yosuga-no-sora-miband/tree/main) | 基础播放器 |
 
 > 规模按当前运行期页表统计；页数会随重新转换/修 bug 变化，以各仓库 README 为准。
+
+### 版本约定
+
+- **四部重制版**：`new` 分支 = 新版（重制播放器，推荐）；`main` 分支 = 旧版（早期播放器/转换工具，保留用于兼容已有链接）。
+- **纸魔 / 缘之空**：`main` = 基础版（早期引擎），暂未重制。
+- 各作品 README 只保留作品自身信息；通用移植教程、踩坑记录、新作 checklist 统一在本仓库维护。
+- 下载与更新统一走本仓库 [Releases](https://github.com/hezdaaa/hezdaaa-gal-ports/releases)。
 
 ## 🧩 播放器能力对比
 
