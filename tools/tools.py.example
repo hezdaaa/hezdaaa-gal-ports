@@ -1,0 +1,35 @@
+# -*- coding: utf-8 -*-
+"""作品管线脚本的共享工具加载器。复制到 <作品>_work/code/tools.py。
+
+约定：<作品>_work/code/tools.py 与快应用工程 <项目>/ 同级，共用库在 重制/_tools/
+（或从本仓库 tools/shared 拷贝到同位置）。按文件路径加载，避免与系统包重名。
+"""
+import os
+import sys
+import types
+import importlib.util
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+# 重制/<作品>_work/code/tools.py → 重制/_tools
+TOOLS_DIR = os.path.join(os.path.dirname(os.path.dirname(HERE)), "_tools")
+
+
+def _load(name):
+    if "remake_tools_pkg" not in sys.modules:
+        pkg = types.ModuleType("remake_tools_pkg")
+        pkg.__path__ = [TOOLS_DIR]
+        sys.modules["remake_tools_pkg"] = pkg
+    path = os.path.join(TOOLS_DIR, name + ".py")
+    if "remake_tools_pkg." + name in sys.modules:
+        return sys.modules["remake_tools_pkg." + name]
+    spec = importlib.util.spec_from_file_location("remake_tools_pkg." + name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules["remake_tools_pkg." + name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+sprites = _load("sprites")
+imgutil = _load("imgutil")
+pimg = _load("pimg")
+cg = _load("cg")

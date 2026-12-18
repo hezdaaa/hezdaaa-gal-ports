@@ -22,6 +22,14 @@
 
 适用于任何 KiriKiri2（`.ks.scn` / FreeMote）作品，不限于本合集。
 
+## 🧰 通用工具
+
+本仓库 `tools/` 提供可共用的 Python 管线工具（别人拿到就能用）：
+
+- `tools/shared/`：pimg 解包/差分 CG 合成、立绘解析、图片处理、SD/cimg 去重、`.pbd` 解码
+- `tools/pipeline/`：converter / merger / brancher / cg_worker / build_sprites / build_bg / sync_src / gen_pages / validate / dfs_check 通用基线
+- 用法、`config.py` 键表与各作品差异开关见 [tools/README.md](./tools/README.md) 与 [移植指南.md §17–18](./移植指南.md)
+
 ## 🎮 作品列表
 
 | 作品 | 原名 | 规模 | 源码（新版 / 旧版） | 状态 |
