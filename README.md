@@ -38,7 +38,7 @@
 | 千恋＊万花 | 千恋＊万花 | 55,861 页 / 112 块 | [新版](https://github.com/hezdaaa/qlwh-mibandported/tree/new) · [旧版](https://github.com/hezdaaa/qlwh-mibandported/tree/main) | 完成（6 线 + 后日谈） |
 | 天使☆騒々 RE-BOOT! | 天使☆騒々 RE-BOOT! | 62,683 页 / 126 块 | [新版](https://github.com/hezdaaa/tsxxreboot-miband/tree/new) · [旧版](https://github.com/hezdaaa/tsxxreboot-miband/tree/main) | 完成（6 线 + 后日谈） |
 | LimeLight Lemonade Jam | ライムライト・レモネードジャム | 69,818 页 / 140 块 | [新版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/new) · [旧版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/main) | 完成（6 线 + 后日谈） |
-| 纸上的魔法使 | 紙上の魔法使い | 12,500 页 / 25 块 | [基础版](https://github.com/hezdaaa/zhishang-mofashi-miband/tree/main) | 基础播放器 |
+| 纸上的魔法使 | 紙上の魔法使い | 39,159 页 / 79 块 | [基础版](https://github.com/hezdaaa/zhishang-mofashi-miband/tree/main) | 基础播放器（基础版引擎） |
 | 缘之空 | ヨスガノソラ | 39,481 页 / 80 块 | [基础版](https://github.com/hezdaaa/yosuga-no-sora-miband/tree/main) | 基础播放器 |
 
 > 规模按当前运行期页表统计；页数会随重新转换/修 bug 变化，以各仓库 README 为准。
