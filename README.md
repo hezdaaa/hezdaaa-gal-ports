@@ -40,19 +40,20 @@
 | LimeLight Lemonade Jam | ライムライト・レモネードジャム | 69,818 页 / 140 块 | [新版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/new) · [旧版](https://github.com/hezdaaa/limelight-lemonade-jam-miband/tree/main) | 完成（6 线 + 后日谈） |
 | 纸上的魔法使 | 紙上の魔法使い | 39,159 页 / 79 块 | [基础版](https://github.com/hezdaaa/zhishang-mofashi-miband/tree/main) | 基础播放器（基础版引擎） |
 | 缘之空 | ヨスガノソラ | 39,481 页 / 80 块 | [基础版](https://github.com/hezdaaa/yosuga-no-sora-miband/tree/main) | 基础播放器 |
+| 魔女的夜宴 | 魔女的夜宴（サノバウィッチ） | 53,342 页 / 107 块 | [main](https://github.com/hezdaaa/sanoba-witch-miband/tree/main) | 完成（5 线主线 + 宁々二周目 restart） |
 
 > 规模按当前运行期页表统计；页数会随重新转换/修 bug 变化，以各仓库 README 为准。
 
 ### 版本约定
 
-- **四部重制版**：`new` 分支 = 新版（重制播放器，推荐）；`main` 分支 = 旧版（早期播放器/转换工具，保留用于兼容已有链接）。
+- **五部重制版**：`new` 分支 = 新版（重制播放器，推荐）；`main` 分支 = 旧版（早期播放器/转换工具，保留用于兼容已有链接）。魔女暂无 `new` 分支，`main` 即为该作品源码。
 - **纸魔 / 缘之空**：`main` = 基础版（早期引擎），暂未重制。
 - 各作品 README 只保留作品自身信息；通用移植教程、踩坑记录、新作 checklist 统一在本仓库维护。
 - 下载与更新统一走本仓库 [Releases](https://github.com/hezdaaa/hezdaaa-gal-ports/releases)。
 
 ## 🧩 播放器能力对比
 
-| 能力 | 四部重制版（DR / 千恋 / 天使 / LLJ） | 纸魔 / 缘之空 |
+| 能力 | 五部重制版（DR / 千恋 / 天使 / LLJ / 魔女） | 纸魔 / 缘之空 |
 |---|---|---|
 | 分块按需加载（500 页/块） | ✅ | ✅ |
 | 存读档 / 已读标记 | ✅ | ✅ |
