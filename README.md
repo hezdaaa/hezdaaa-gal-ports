@@ -41,8 +41,8 @@
 | 纸上的魔法使 | 紙上の魔法使い | 39,159 页 / 79 块 | [基础版](https://github.com/hezdaaa/zhishang-mofashi-miband/tree/main) | 基础播放器（基础版引擎） |
 | 缘之空 | ヨスガノソラ | 39,481 页 / 80 块 | [基础版](https://github.com/hezdaaa/yosuga-no-sora-miband/tree/main) | 基础播放器 |
 | 魔女的夜宴 | 魔女的夜宴（サノバウィッチ） | 53,342 页 / 107 块 | [main](https://github.com/hezdaaa/sanoba-witch-miband/tree/main) | 完成（5 线主线 + 宁々二周目 restart） |
-| 少女领域 | お嬢様☆はーてぃ♪ | 29,850 页 / 60 块 | 本地源码（待建库） | 完成（3 线 + 后日谈） |
-| 死馆 | 死館 | 17,405 页 / 35 块 | 本地源码（待建库） | 完成（单一主线 + CG 鉴赏） |
+| 少女领域 | お嬢様☆はーてぃ♪ | 29,850 页 / 60 块 | [main](https://github.com/hezdaaa/otome-domain-miband/tree/main) | 完成（3 线 + 后日谈） |
+| 死馆 | 死館 | 17,405 页 / 35 块 | [main](https://github.com/hezdaaa/siguan-miband/tree/main) | 完成（单一主线 + CG 鉴赏） |
 
 > 规模按当前运行期页表统计；页数会随重新转换/修 bug 变化，以各仓库 README 为准。
 
