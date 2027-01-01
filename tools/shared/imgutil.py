@@ -61,7 +61,7 @@ def pngquant_file(path, quality="65-90", nofs=False):
     import shutil
     import subprocess
     import tempfile
-    exe = os.environ.get("PNGQUANT", r"C:\Program Files (x86)\pngquant\pngquant.exe")
+    exe = os.environ.get("PNGQUANT", "pngquant")
     if not os.path.exists(exe):
         w = shutil.which("pngquant")
         if w:

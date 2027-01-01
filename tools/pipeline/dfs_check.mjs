@@ -1,12 +1,12 @@
 // 全选项 DFS：验证每条选择路径都以 end 结束，且不会回到选择页/重复页。
 // 用法：node dfs_check.mjs <项目根目录> [剧本_合并目录]
-//   例：node dfs_check.mjs E:/HP/Documents/1/gal/重制/llj
-// 不传参时默认用作者环境的 重制/llj 与 重制/llj_work/out/剧本_合并
+//   例：node dfs_check.mjs /path/to/gal_project（如 ~/gal/重制/llj）
+// 必须传入项目根目录；第二个参数可选（默认 <作品根> 同级的 <作品名>_work/out/剧本_合并）
 import fs from 'fs'
 import path from 'path'
 import { pathToFileURL } from 'url'
 
-const ROOT = process.argv[2] || 'E:/HP/Documents/1/gal/重制/llj'
+const ROOT = process.argv[2] || process.cwd()
 const WORK = path.join(path.dirname(ROOT), path.basename(ROOT) + '_work')
 const MERGED = process.argv[3] || path.join(WORK, 'out', '剧本_合并')
 

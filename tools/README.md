@@ -43,9 +43,9 @@ tools/
 
 | 环境变量 | 默认 |
 |---|---|
-| `PSB_DECOMPILE` | `E:\文档\桌面\文件\杂项\KRKR解包工具\FreeMoteViewer\PsbDecompile.exe` |
-| `GARBRO` | `E:\文档\桌面\文件\杂项\KRKR解包工具\GARbro2\GARbro.Console.exe` |
-| `PNGQUANT` | `C:\Program Files (x86)\pngquant\pngquant.exe` |
+| `PSB_DECOMPILE` | `PsbDecompile.exe`（从 PATH 查找） |
+| `GARBRO` | `GARbro.Console.exe`（从 PATH 查找） |
+| `PNGQUANT` | `pngquant`（从 PATH 查找） |
 
 ## 接入到新作品
 

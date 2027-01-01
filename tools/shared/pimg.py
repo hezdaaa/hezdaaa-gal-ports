@@ -26,10 +26,9 @@ import collections
 
 from . import imgutil
 
-PSB = os.environ.get("PSB_DECOMPILE",
-                     r"E:\文档\桌面\文件\杂项\KRKR解包工具\FreeMoteViewer\PsbDecompile.exe")
-GARBRO = os.environ.get("GARBRO",
-                        r"E:\文档\桌面\文件\杂项\KRKR解包工具\GARbro2\GARbro.Console.exe")
+# 外部程序默认按 PATH 查找；放到 PATH 即可，或用环境变量指定完整路径。
+PSB = os.environ.get("PSB_DECOMPILE", "PsbDecompile.exe")
+GARBRO = os.environ.get("GARBRO", "GARbro.Console.exe")
 VAR_RE = re.compile(r"^(ev\d{3})_?([a-z])([a-z])$", re.I)
 _CACHE = collections.OrderedDict()
 _TMP_ROOT = os.path.join(tempfile.gettempdir(), "pimg_decode")
